@@ -8,7 +8,7 @@ A simple browser console script to **leave all your subscribed subreddits at onc
 2. Open your browser's Developer Console:
    - **Mac**: `Cmd + Option + J`
    - **Windows/Linux**: `F12` → Console tab
-3. Copy & paste the entire contents of [`unsubscribe_all.js`](./unsubscribe_all.js) into the console
+3. Copy & paste the entire contents of [`reddit-unsubscribe.js`](./src/reddit-unsubscribe.js) into the console
 4. Press **Enter** and watch it go ✅
 
 ## 📸 Demo
